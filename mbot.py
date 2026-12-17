@@ -668,12 +668,12 @@ async def cmd_termux(message: types.Message):
 <a href="https://f-droid.org/packages/com.termux/">Termux</a> / <a 
 	href="https://f-droid.org/packages/com.termux.api/">Termux API</a>
 
-<code>pkg install openssl openssl-tool python3 git termux-api</code>
+<code>pkg install tur-repo openssl python3 python-pillow python-aiohttp git termux-api</code>
 
 далі клонуємо 
 <code>git clone https://github.com/S1S13AF7/ub4tg</code>
 
-<code>cd ub4tg && pip3 install -r requirements.txt</code>
+<code>cd ub4tg && pip3 install --no-cache-dir -r requirements.txt</code>
 
 запуск: <code>python3 ubot.py</code>
 
@@ -685,8 +685,8 @@ async def cmd_startrek(message: types.Message):
 	text='''
 Як дивитись «Star Trek»?! Легко і просто береш і дивишся. 
 Або якщо цікавить правильний порядок то 
-<a href = "https://thestartrekchronologyproject.blogspot.com/2009/09/and-now-conclusion.html">список всіх серій</a>:
-<code>https://thestartrekchronologyproject.blogspot.com/2009/09/and-now-conclusion.html</code>
+<a href = "https://misc.pp.ua/pages/ST.php">список всіх серій</a>:
+<code>https://misc.pp.ua/pages/ST.php</code>
 
 	'''
 	await message.answer(text,parse_mode=types.ParseMode.HTML)
